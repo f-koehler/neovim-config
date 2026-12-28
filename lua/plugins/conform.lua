@@ -1,6 +1,6 @@
 local formatters_by_ft = {
     c = { "clang-format" },
-    cmake = { "cmake_format" },
+    cmake = { "gersemi" },
     cpp = { "clang-format" },
     css = { "prettier" },
     go = { "gofmt" },
@@ -32,11 +32,9 @@ local mason_exclude = {
 
 -- conform's formatter id doesn't always match the executable or the mason package name
 local executable_by_formatter = {
-    cmake_format = "cmake-format",
     terraform_fmt = "terraform",
 }
 local mason_package_by_formatter = {
-    cmake_format = "cmakelang",
     terraform_fmt = "terraform",
 }
 
